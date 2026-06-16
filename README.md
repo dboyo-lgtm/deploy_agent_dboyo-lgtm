@@ -37,3 +37,5 @@ The trap will:
 2) Delete the incomplete attendance_tracker_{input}/ directory
 
 Now your script has successfully been run and you are good to go.  
+
+Video link: https://drive.google.com/file/d/1L7S736fUU1AcQtzNW3WTf_MrcfwK5ez_/view?usp=drive_link
